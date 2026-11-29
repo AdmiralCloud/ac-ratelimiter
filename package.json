@@ -10,8 +10,8 @@
   "license": "MIT",
   "homepage": "https://www.admiralcloud.com",
   "dependencies": {
-    "ac-custom-error": "^2.0.11",
-    "ac-ip": "^5.0.10",
+    "ac-custom-error": "^2.0.12",
+    "ac-ip": "^5.0.12",
     "node-cache": "^5.1.2"
   },
   "devDependencies": {
