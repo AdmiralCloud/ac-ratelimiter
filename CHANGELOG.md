@@ -1,3 +1,12 @@
+## [3.0.2](https://github.com/admiralcloud/ac-ratelimiter/compare/v3.0.1..v3.0.2) (2026-11-29 14:22:50)
+
+
+### Chores
+
+
+* **App:** Updated packages | MP | [e56ea7ad5ba99a34531c03c7785ec68104ca0c07](https://github.com/admiralcloud/ac-ratelimiter/commit/e56ea7ad5ba99a34531c03c7785ec68104ca0c07)    
+Updated packages  
+Co-Authored-By: Claude Sonnet 5.5 <noreply@anthropic.com>
 ## [3.0.1](https://github.com/admiralcloud/ac-ratelimiter/compare/v3.0.0..v3.0.1) (2026-10-16 15:27:53)
 
 
