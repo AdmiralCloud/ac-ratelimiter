@@ -1,3 +1,18 @@
+## [3.0.3](https://github.com/admiralcloud/ac-ratelimiter/compare/v3.0.2..v3.0.3) (2026-11-29 15:17:44)
+
+
+### Chores
+
+
+* **App:** Updated packages | MP | [63d7e30cd53426b42d6b07451dcc84adcfd767e7](https://github.com/admiralcloud/ac-ratelimiter/commit/63d7e30cd53426b42d6b07451dcc84adcfd767e7)    
+Updated packages  
+Co-Authored-By: Claude Sonnet 5.5 <noreply@anthropic.com>
+### Chores
+
+
+* **App:** Removed test exit code fallback | MP | [2e953db40256d07c5bcb5d7fcb6231d049551c37](https://github.com/admiralcloud/ac-ratelimiter/commit/2e953db40256d07c5bcb5d7fcb6231d049551c37)    
+Removed the || : fallback from the test script so failing tests make yarn test fail.  
+Co-Authored-By: Claude Sonnet 5.5 <noreply@anthropic.com>
 ## [3.0.2](https://github.com/admiralcloud/ac-ratelimiter/compare/v3.0.1..v3.0.2) (2026-11-29 14:22:50)
 
 
